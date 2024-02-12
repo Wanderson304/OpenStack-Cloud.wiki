@@ -1,4 +1,4 @@
-**Cursos**
+**Formação**
 
 [Curso OpenStack](https://www.youtube.com/watch?v=deiPxC8SOZk&list=PL0zspxm7AK_DsypYjkFVEU7ZxPn5gReKF) <br>
 [Curso completo Openstack: De principiante a avanzado](https://www.udemy.com/course/curso-openstack-y-cloudcomputing/) <br>
