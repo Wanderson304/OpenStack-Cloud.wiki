@@ -8,3 +8,5 @@ Associado a [Eve](https://github.com/Wanderson304/Eveo/wiki) <br>
 [Infraestrutura de Cloud com OpenStackt](https://www.youtube.com/playlist?list=PLv1x2CZtr84l6uUWexACKOXECnCEkipux) <br>
 
 **Outros**
+
+[Tutorial do OpenStack – Administre sua nuvem privada (curso completo)](https://www.freecodecamp.org/portuguese/news/tutorial-do-openstack-administre-sua-nuvem-privada-curso-completo/) <br>
